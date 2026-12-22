@@ -1,9 +1,9 @@
 # Requirements for development
 
-pytest==7.0.1
+pytest==9.0.3
 pytest-cov
 pytest-mock==3.6.1
-requests==2.25.1
+requests==2.33.0
 
 requirements-parser==0.2.0
 
@@ -16,7 +16,7 @@ scrapbook
 jupyter
 nbval
 
-docutils<0.18
+docutils<0.24
 sphinx==3.1.1
 sphinx-gallery==0.8.1
 pydata-sphinx-theme==0.3.0
