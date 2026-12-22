@@ -1,6 +1,6 @@
 # Requirements for raiwidgets development
 
-pytest==7.0.1
+pytest==9.0.3
 pytest-cov
 pytest-mock==3.6.1
 
@@ -23,7 +23,7 @@ scrapbook
 jupyter
 nbval
 
-docutils<=0.19
+docutils<=0.23.2
 sphinx==5.0.2
 sphinx-gallery==0.10.0
 pydata-sphinx-theme==0.7.2
